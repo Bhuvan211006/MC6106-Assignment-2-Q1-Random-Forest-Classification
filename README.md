@@ -392,7 +392,7 @@ Thus, the assignment successfully demonstrates the application of Random Forest 
 
 ## Author
 
-**Bhuvaneshwaran K **
+Bhuvaneshwaran K
 
 Master of Computer Applications (MCA)  
 S.A. Engineering College, Chennai
